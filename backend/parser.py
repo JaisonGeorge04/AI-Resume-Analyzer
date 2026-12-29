@@ -1,7 +1,7 @@
 import io
 import os
 # pyrefly: ignore [missing-import]
-import pdfplumber
+import pdfplumber 
 from pypdf import PdfReader
 from docx import Document 
 
