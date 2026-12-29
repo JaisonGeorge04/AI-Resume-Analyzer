@@ -2,7 +2,7 @@ import os
 # pyrefly: ignore [missing-import]
 from fastapi import FastAPI, File, UploadFile, Form, HTTPException, status
 # pyrefly: ignore [missing-import]
-from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.cors import CORSMiddleware 
 from pydantic import BaseModel
 from typing import Optional
  
