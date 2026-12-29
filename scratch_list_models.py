@@ -14,3 +14,4 @@ if api_key:
                 print(f" - {m.name}")
     except Exception as e:
         print(f"Error listing models: {e}")
+ 
